@@ -1,0 +1,38 @@
+type User @table {
+  displayName: String!
+  createdAt: Timestamp!
+  email: String
+  photoUrl: String
+}
+
+type Prompt @table {
+  user: User!
+  text: String!
+  name: String!
+  createdAt: Timestamp!
+  description: String
+}
+
+type AIModel @table {
+  name: String!
+  provider: String!
+  description: String
+  configOptions: String
+}
+
+type Comparison @table {
+  user: User!
+  prompt: Prompt!
+  createdAt: Timestamp!
+  notes: String
+}
+
+type ModelOutput @table {
+  comparison: Comparison!
+  aiModel: AIModel!
+  output: String!
+  executionTime: Int!
+  createdAt: Timestamp!
+  rating: Int
+  feedback: String
+}

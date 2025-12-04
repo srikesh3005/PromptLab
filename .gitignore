@@ -2,7 +2,38 @@ node_modules/
 dist/
 .env
 .env.local
+.env.development
+.env.production
 .DS_Store
 .vscode/
 coverage/
 npm-debug.log
+*.log
+
+# Frontend environment
+frontend/.env
+frontend/.env.local
+frontend/.env.development
+frontend/.env.production
+
+# Backend environment
+backend/.env
+backend/.env.local
+backend/.env.development
+backend/.env.production
+
+# Firebase
+*.firebase*.json
+*-firebase-adminsdk-*.json
+.firebase/
+
+# Build outputs
+frontend/dist/
+backend/dist/
+*.tsbuildinfo
+
+# IDE
+.idea/
+*.swp
+*.swo
+*~
